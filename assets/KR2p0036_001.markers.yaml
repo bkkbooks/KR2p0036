@@ -167,6 +167,7 @@ markers:
   - {type: punctuation, offset: 245, content: ',', id: KR2p0036_tls_001-bkkpn94}
   - {type: 'tls:seg', offset: 245, content: '', id: KR2p0036_tls_001-6a.4}
   - {type: 'tls:seg', offset: 249, content: '', id: KR2p0036_tls_001-6a.5}
+  - {type: substitution, offset: 252, original: 偁, replacement: 稱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20183}}
   - {type: punctuation, offset: 255, content: '?', id: KR2p0036_tls_001-bkkpn95}
   - {type: 'tls:seg', offset: 255, content: '', id: KR2p0036_tls_001-6a.6}
   - {type: punctuation, offset: 262, content: '?', id: KR2p0036_tls_001-bkkpn96}
@@ -239,4 +240,4 @@ markers:
   - {type: punctuation, offset: 390, content: ), id: KR2p0036_tls_001-bkkpn127}
   - {type: xml-element, offset: 391, content: '', id: KR2p0036_tls_001-bkkxmlele18, name: p, role: close, attrs: {source: 'SHANGBO.ZIGAO 2.5.9 (STRIPS 12-13) JI XUSHENG 2: 27'}}
   back: []
-hash: sha256:1d6ebba72f13674cc4b7b9edafd5e619f389898b8448f36285e09d84fc2d5220
+hash: sha256:2f036fa5fc764824a61dd203f310e80843f14c69452384ca24283c0bacdcac47
