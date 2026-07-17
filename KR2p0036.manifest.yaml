@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 1, filename: KR2p0036_001.yaml, hash: 'sha256:1cc8f8a0636844d09818787edb35ca33c069f2f2fa69fe3367cd90631cda383b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0036_001.markers.yaml, hash: 'sha256:2f036fa5fc764824a61dd203f310e80843f14c69452384ca24283c0bacdcac47'}
+  - {seq: 1, role: markers, filename: assets/KR2p0036_001.markers.yaml, hash: 'sha256:09751e21c0f6b5947932b1de9ba1d049528a827e12a016f8332f7e6ec5632291'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,7 @@ table_of_contents:
   label: ''
   type: section
   level: 1
-hash: sha256:946a0d12a2c717634e0c4b55f60d27baabff5480eaf3074f3f1103283420ff64
+hash: sha256:fbace35fe7877fd45f0affb73c7eb2a3e3168c02339225ba692261446583f39d
 editions:
 - short: tls
 mappings:
